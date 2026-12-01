@@ -9,7 +9,7 @@ Implements:
   - Clinical Metrics: DSC, IoU, 95th Percentile Hausdorff Distance (HD95 in mm), Expected Calibration Error (ECE)
 """
 
-from typing import Dict, List, Union
+from typing import Dict, List, Tuple, Union
 import numpy as np
 import torch
 import torch.nn as nn
