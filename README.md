@@ -14,6 +14,7 @@
     <a href="#-project-status-research-paper-and-license"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License"></a>
     <a href="#-project-status-research-paper-and-license"><img src="https://img.shields.io/badge/status-active%20development-blue" alt="Active development"></a>
     <a href="#-contributing"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="Pull requests welcome"></a>
+    <a href="https://github.com/achotanibhavikoffice-ui/NeuroSeg/actions/workflows/ci.yml"><img src="https://github.com/achotanibhavikoffice-ui/NeuroSeg/actions/workflows/ci.yml/badge.svg" alt="NeuroSeg CI"></a>
   </p>
 </div>
 
